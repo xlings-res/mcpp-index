@@ -3,14 +3,14 @@
   "indexes": {
     "mcpp": {
       "format_version": 1,
-      "index_version": "bf5761ef",
+      "index_version": "b3e61a97",
       "index_name": "mcpp",
-      "generated_at": "2027-01-02T00:49:42Z",
-      "source_commit": "bf5761efbdaf40960bed13eebe2fe78010605ec2",
+      "generated_at": "2027-01-02T01:44:00Z",
+      "source_commit": "b3e61a97cf5f52b7a94c27ebe28bc5da8462e7a0",
       "artifact": {
-        "name": "mcpp-index-bf5761ef.tar.gz",
-        "sha256": "1952eb98706f9ca98167c0bff133ce3d6984a6253a3f2671a7c81c22c111702e",
-        "size": 1402835
+        "name": "mcpp-index-b3e61a97.tar.gz",
+        "sha256": "0fbe95d09dd87d59142f9a4b82b1a091ccb7698ccb866a915580ca58836648e6",
+        "size": 1402882
       },
       "signature": null
     }
